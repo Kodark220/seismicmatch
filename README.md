@@ -1,6 +1,6 @@
 # Seismic Cipher Clash
 
-Memory card game with a global daily leaderboard API ready for Render.
+Memory card game with a global daily leaderboard.
 
 ## Run locally
 
@@ -37,9 +37,23 @@ Open:
 - `/` for landing page
 - `/game` for game page
 
-Note:
+## Vercel Postgres (global leaderboard)
 
-- On Vercel static deploy, leaderboard falls back to browser local storage unless you add a managed DB/KV backend.
+This repo includes `api/scores.js` for Vercel Functions using `@vercel/postgres`.
+
+1. In Vercel project dashboard, go to `Storage`.
+2. Create a `Postgres` database.
+3. Click `Connect Project` for this app.
+4. Redeploy the project.
+
+After that, the game uses global shared scores via:
+
+- `GET /api/scores?date=YYYY-MM-DD`
+- `POST /api/scores`
+
+Fallback behavior:
+
+- If API/DB is unavailable, the client falls back to local browser storage.
 
 ## Render deploy
 

@@ -4,6 +4,9 @@
   "private": true,
   "description": "Seismic memory match game with a Render-ready global leaderboard API.",
   "main": "server.js",
+  "dependencies": {
+    "@vercel/postgres": "^0.10.0"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js"
