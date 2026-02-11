@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seismic Cipher Clash - Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="gameApp" class="app">
+      <header class="top">
+        <div>
+          <div class="brand">
+            <img
+              class="brand-logo"
+              src="assets/seismic-logo-mark.png"
+              alt="Seismic logo"
+              loading="eager"
+            />
+          </div>
+          <h1>Seismic Cipher Clash</h1>
+          <p class="subtitle">Flip fast. Pair Seismic innovations with the right privacy tech.</p>
+        </div>
+        <button id="restartBtn" class="btn" type="button">New Round</button>
+      </header>
+
+      <section class="hud">
+        <div class="stat">
+          <span>Player</span>
+          <strong id="playerName">--</strong>
+        </div>
+        <div class="stat">
+          <span>Time</span>
+          <strong id="time">00:00</strong>
+        </div>
+        <div class="stat">
+          <span>Moves</span>
+          <strong id="moves">0</strong>
+        </div>
+        <div class="stat">
+          <span>Daily Best</span>
+          <strong id="dailyBest">--</strong>
+        </div>
+        <div class="stat">
+          <span>Challenge Date</span>
+          <strong id="challengeDate"></strong>
+        </div>
+      </section>
+
+      <section class="board-wrap">
+        <div id="board" class="board" aria-label="Memory card board"></div>
+      </section>
+
+      <section class="leaderboard">
+        <h2>Daily Leaderboard</h2>
+        <ol id="leaderboardList"></ol>
+      </section>
+    </main>
+
+    <template id="cardTemplate">
+      <button class="card" type="button">
+        <span class="card-face card-front">
+          <img
+            class="card-front-logo"
+            src="assets/seismic-logo-mark.png"
+            alt="Seismic"
+            loading="lazy"
+          />
+        </span>
+        <span class="card-face card-back"></span>
+      </button>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>

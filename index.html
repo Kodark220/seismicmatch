@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seismic Cipher Clash</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section id="landing" class="landing" aria-label="Game landing">
+      <img class="landing-bg-logo" src="assets/seismic-logo-mark.png" alt="" aria-hidden="true" />
+      <div class="landing-card">
+        <h2>Enter The Arena</h2>
+        <p>Drop your username and start the Seismic challenge.</p>
+        <form id="startForm" class="start-form">
+          <input
+            id="usernameInput"
+            name="username"
+            type="text"
+            maxlength="20"
+            autocomplete="nickname"
+            placeholder="Username"
+            required
+          />
+          <button class="btn" type="submit">Start Game</button>
+        </form>
+      </div>
+    </section>
+    <script src="landing.js"></script>
+  </body>
+</html>
